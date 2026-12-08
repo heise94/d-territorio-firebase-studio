@@ -1,106 +1,17 @@
 # D-TERRITORIO 4.0 — Documentación
 
-Esta carpeta contiene la documentación de diseño y arquitectura de D-TERRITORIO 4.0.
+Estado al 08-12-2026: diseño y especificación inicial, listos para iniciar desarrollo con decisiones pendientes señaladas. No hay producción V4 verificada.
 
 ## Documentos
+1. [Documento maestro](D-TERRITORIO-V4-SPEC.md)
+2. [Modelo de datos](DATA-MODEL.md)
+3. [Arquitectura](SYSTEM-ARCHITECTURE.md)
+4. [Spatial OS y simplicidad operativa](UI-DESIGN-SYSTEM.md)
+5. [Flujos UX](UX-FLOWS.md)
+6. [Permisos](PERMISSIONS.md)
+7. [Especificaciones de pantallas](SCREEN-SPECS.md)
+8. [Plan piloto 14 de diciembre](RELEASE-2026-12-14.md)
+9. [Pruebas de aceptación](ACCEPTANCE-TESTS.md)
 
-### 1. D-TERRITORIO-V4-SPEC.md
-Documento maestro funcional.
-
-Define:
-- visión;
-- SaaS multi-tenant;
-- módulos;
-- programa;
-- territorios;
-- ciclos;
-- campañas;
-- S-13;
-- fases.
-
-### 2. DATA-MODEL.md
-Modelo de datos.
-
-Define:
-- entidades;
-- relaciones;
-- Firestore;
-- TerritoryCycle;
-- WorkSession;
-- ProgramAssignment;
-- S-13 calculado;
-- seguridad e integridad.
-
-### 3. SYSTEM-ARCHITECTURE.md
-Arquitectura técnica.
-
-Define:
-- frontend;
-- Firebase;
-- autenticación;
-- multi-tenancy;
-- Google Maps;
-- generación de documentos;
-- realtime;
-- seguridad;
-- entornos.
-
-### 4. UI-DESIGN-SYSTEM.md
-Sistema visual oficial **Spatial OS**.
-
-Define:
-- referencia visual;
-- tipografía;
-- colores;
-- sidebar;
-- topbar;
-- mapas;
-- cards;
-- estados;
-- accesibilidad;
-- reglas para Codex/Antigravity.
-
-### 5. UX-FLOWS.md
-Flujos principales de usuario.
-
-Define:
-- onboarding;
-- programa;
-- grupos;
-- feriados;
-- publicación;
-- reporte;
-- ciclos;
-- campañas;
-- S-13;
-- visita del superintendente;
-- importación de mapas.
-
-### 6. PERMISSIONS.md
-Matriz de roles y permisos SaaS/congregación.
-
-Define:
-- administrador SaaS;
-- administrador congregación;
-- encargado de territorios;
-- capitán;
-- solo lectura;
-- reglas de acceso por tenant;
-- acciones sensibles.
-
----
-
-## Estado
-
-**Fase actual:** Fase 0 — Especificación.
-
-Antes de comenzar implementación productiva deben quedar validados:
-
-- documento maestro;
-- modelo de datos;
-- arquitectura;
-- UI Design System;
-- UX Flows;
-- roles y permisos;
-- reglas S-13;
-- navegación principal.
+## Inicio de implementación
+Leer en ese orden; aplicar las secciones de simplicidad operativa más recientes. No modificar el sistema legado. Crear un repositorio privado separado, entorno Firebase V4 y datos sintéticos. La meta de lanzamiento está condicionada a pruebas, migración, seguridad y aprobación expresa. Resolver decisiones pendientes antes de automatizar reportes históricos. No copiar datos personales ni credenciales a GitHub.
