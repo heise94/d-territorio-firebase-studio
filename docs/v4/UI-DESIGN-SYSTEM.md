@@ -1,7 +1,7 @@
 # D-TERRITORIO 4.0 — UI Design System
 
 **Documento:** UI-DESIGN-SYSTEM.md  
-**Versión:** 0.1  
+**Versión:** 0.2  
 **Fecha:** 24-09-2026  
 **Estado:** Línea visual oficial
 
@@ -434,3 +434,24 @@ Requisitos:
 # 21. Prompt base de implementación
 
 > Implementa esta pantalla de D-TERRITORIO 4.0 siguiendo estrictamente UI-DESIGN-SYSTEM.md y tomando como referencia principal el mockup aprobado de Territorios / Spatial OS. No quiero un dashboard genérico. Mantén sidebar oscuro premium, topbar clara, Geist/Inter, verde/teal como identidad, paneles blancos, bordes suaves, mapas protagonistas, microinteracciones discretas y jerarquía clara. No alteres reglas funcionales documentadas en D-TERRITORIO-V4-SPEC.md y DATA-MODEL.md.
+
+
+---
+
+# 22. Simplicidad operativa — decisión del 08-12-2026
+
+Esta sección prevalece sobre cualquier ejemplo previo que muestre demasiados controles. El propietario solicita una interfaz hermosa, pero simple y centrada en la tarea.
+
+- Un CTA principal por pantalla, con segunda acción visible únicamente cuando sea necesaria; navegación temporal y búsqueda no cuentan como CTA.
+- Contenido operativo primero: evitar tarjetas de métricas redundantes, paneles laterales permanentes, filtros acumulados y decoraciones que quitan espacio.
+- Detalles y edición bajo demanda mediante drawer/modal; devolver todo el espacio al cerrar. Acciones secundarias en menú contextual. Configuración global en Ajustes.
+- Geist, sidebar navy #08141B / #0B1D26, superficies #FFFFFF, fondo #F4F7F8, texto #12212A, acento #12D6A0, Lucide. Para texto blanco en botones usar un teal suficientemente oscuro (p.ej. #08775E) y verificar contraste WCAG AA. Estados con texto/icono, no solo color.
+- Desktop primero: 1366×768 y 1440×900, sin scroll horizontal de toda la aplicación. Sidebar expandido ~208 px, contraído ~64 px; topbar ~56 px; contenido con padding 16–24 px. Valores de referencia, adaptables a accesibilidad.
+- Programa: calendario de siete días ocupa al menos 75% del espacio útil cuando el editor está cerrado. Cada salida muestra horario, capitán, familia/casa, dirección visible o expandible, territorio(s) y tipo cuando corresponda. No asumir dos horarios ni inventar turnos. Sábado por grupos muestra todos los grupos activos en sus horarios configurados. Acciones visibles: Publicar programa, Vista congregación y navegación de período. Clic en salida o espacio vacío abre editor. Feriados y conflictos se muestran en su contexto.
+- Territorios: mapa protagonista, buscador y selector de vista; detalle solo al seleccionar. Mapa/lista/tarjetas pertenecen exclusivamente al tenant activo. Nunca replicar la leyenda multi-congregación de un mockup.
+- S-13: vista previa protagonista, período y Descargar PDF; modo estándar/gestión y validaciones discretos. Usar referencia de formulario real, no inventar formato.
+- Capitanes, casas y campañas: búsqueda, lista compacta y alta; detalle bajo demanda. Inicio: próxima actividad, territorios pendientes y accesos pertinentes, sin duplicar estadísticas.
+- No inventar datos operativos a partir de imágenes. D-Assist, clima, notificaciones avanzadas y decoración del sidebar se posponen.
+- No publicar controles sin funcionalidad. Mockups no son código ni datos reales. Stack acordado: Next.js + TypeScript + Firebase + Google Maps; no Flutter.
+
+Criterios: tarea principal identificable rápidamente, calendario legible, navegación por teclado, foco visible, controles operativos y estados de carga/error/vacío.
