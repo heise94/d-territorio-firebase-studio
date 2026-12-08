@@ -1,7 +1,7 @@
 # D-TERRITORIO 4.0 — Screen Specifications
 
 **Documento:** SCREEN-SPECS.md  
-**Versión:** 0.1  
+**Versión:** 0.2  
 **Fecha:** 24-09-2026
 
 ---
@@ -551,3 +551,46 @@ Crear primero:
 9. Configuración.
 
 Cada nuevo mockup debe compararse con Territorios para validar consistencia.
+
+
+---
+
+# 28. Diseños finales de alcance V4.0 inicial (08-12-2026)
+
+Prevalece sobre diseños saturados anteriores. Aplicar UI-DESIGN-SYSTEM.md sección 22. Los siguientes esquemas son wireframes textuales, no imágenes ni pantallas ya implementadas. La interfaz usa datos reales autorizados o estados vacíos, nunca ejemplos presentados como reales.
+
+## Inicio
+Cabecera: Inicio · Congregación activa.
+Contenido: próximos encuentros (fecha, hora, capitán, casa, territorio), mapa resumido y una pequeña lista de territorios que requieren atención. Sin clima ni IA. Acción principal: Ir al programa. Mostrar solo alertas accionables.
+
+## Programa
+Cabecera: Programa | Semana anterior · rango · siguiente | Vista congregación | Publicar.
+Cuerpo: calendario de 7 columnas y tantos horarios como existan en el tenant. Día por grupos: cuatro grupos en Maquehue, otros tenants según configuración. Sin KPI permanente ni panel de campaña. Tarjeta: hora, capitán, familia, dirección visible/expandible, territorios. Edición en drawer al seleccionar; campo de territorio recomienda cercanía y antigüedad, sin impedir elección autorizada. Indicadores pequeños de feriado, conflicto y estado. La vista mensual y exportación mantienen formato tradicional.
+
+## Capitanes
+Cabecera: Capitanes | Buscar | + Añadir capitán.
+Cuerpo: tabla amplia con nombre, disponibilidad semanal, próxima ausencia, estado y siguiente asignación. Clic en fila abre panel con datos y editor de disponibilidad por slots; excepciones por rango. No requerir cuenta para cada capitán. Edición y archivo en menú contextual.
+
+## Casas
+Cabecera: Casas de salida | Buscar | + Añadir casa.
+Cuerpo: listado con familia, dirección, disponibilidad y territorios cercanos; teléfono solo autorizado. Clic abre detalle/edición, ubicación y relación con territorios. Mapa opcional bajo demanda. No desplegar mapas individuales en cada fila.
+
+## Campañas
+Cabecera: Campañas | + Nueva campaña.
+Cuerpo: campaña activa con nombre, fechas, avance y acceso a mapa; anteriores en lista. Detalle: mapa y leyenda pendiente/asignado/parcial/completado, filtro por estado. Historial independiente del progreso normal. No inventar campañas ni fechas.
+
+## Reportar trabajo
+Cabecera: Reportar salida | fecha.
+Cuerpo: asignaciones pendientes de reporte con capitán y territorio; seleccionar una y registrar No trabajado / Parcial / Completado; manzanas si corresponde, nota opcional. Permitir al encargado reportar por capitán sin cuenta, preservando identidad del capitán real. Reemplazos requieren confirmación autorizada. No trabajado no abre ciclo. La fecha es la del trabajo real, no la de digitación.
+Si ciclo abierto, mostrar nombre y fecha de inicio; no sobrescribir. Si completado, informar fecha de cierre y capitán inicial conservado.
+
+## S-13
+Cabecera: S-13 | período | Descargar PDF.
+Cuerpo: previsualización del formulario tradicional, máximo cuatro ciclos recientes según período, paginación de 20 territorios según referencia. Selector estándar/gestión discreto; colores con leyenda en gestión. Avisos de integridad bajo demanda. Si faltan datos históricos, avisar, no inventarlos. Conservar campos vacíos donde corresponda. Verificar salida con PDF de referencia local antes de producción; nunca subir documentos reales a un repositorio público.
+
+## Ajustes
+Cabecera: Configuración.
+Cuerpo: secciones simples (Congregación, Horarios y grupos, Feriados y excepciones, Usuarios y permisos, Importación y exportación). Un editor activo por vez; Guardar cambios solo si hay edición. Los ajustes no se dispersan por todo el producto.
+
+## Administración SaaS
+Ruta separada, visible solo para administrador de plataforma. Lista de congregaciones (nombre, estado, fecha de alta), crear congregación e invitar administrador. Sin acceso rutinario a datos operativos.
